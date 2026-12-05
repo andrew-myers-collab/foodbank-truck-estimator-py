@@ -1,0 +1,11 @@
+edge.csv: 1,103 cases
+Pallets: 10 (cube bound 11)
+16 ft box truck: 9 trucks. 26 ft box truck: 4 trucks.
+Warning: Soup "big" can: weight limits this pallet, not space. [PLN002]
+Warning: Beans: weight limits this pallet, not space. [PLN002]
+Warning: Heavy anvil: one case is heavier than the pallet weight limit. It is not counted. [PLN001]
+Warning: Wide slab: one case is larger than the pallet floor. It is not counted. [PLN001]
+Warning: Sugar: weight limits this pallet, not space. [PLN002]
+Skipped: Line 7 (Negative) is skipped: length must be a number greater than 0. [LIN001]
+Skipped: Line 8 (Half case) is skipped: cases must be a whole number. [LIN001]
+Skipped: Line 9 is skipped: the food name is empty. [LIN001]

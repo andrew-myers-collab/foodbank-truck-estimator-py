@@ -1,0 +1,1896 @@
+{
+  "lines": 10,
+  "noTruck": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 8
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 40
+          },
+          {
+            "food": "Juice",
+            "cases": 40
+          }
+        ],
+        "cases": 80,
+        "heightCm": 60,
+        "grossKg": 1500,
+        "no": 9
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 5
+          },
+          {
+            "food": "Rice, long grain",
+            "cases": 37
+          },
+          {
+            "food": "Soup \"big\" can",
+            "cases": 11
+          },
+          {
+            "food": "Beans",
+            "cases": 5
+          }
+        ],
+        "cases": 58,
+        "heightCm": 135,
+        "grossKg": 710.5,
+        "no": 10
+      }
+    ],
+    "totals": {
+      "casesIn": 1103,
+      "casesPlaced": 1098,
+      "casesNotFit": 5,
+      "fullPallets": 8,
+      "mixedPallets": 2,
+      "pallets": 10,
+      "cubePallets": 11
+    },
+    "notFit": [
+      {
+        "food": "Heavy anvil",
+        "cases": 3
+      },
+      {
+        "food": "Wide slab",
+        "cases": 2
+      }
+    ],
+    "skipped": [
+      {
+        "row": 7,
+        "food": "Negative",
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "row": 8,
+        "food": "Half case",
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "row": 9,
+        "food": "",
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "truck": null,
+    "trucks": 0,
+    "trips": 0,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Soup \"big\" can: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN002",
+        "message": "Beans: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Heavy anvil: one case is heavier than the pallet weight limit. It is not counted."
+      },
+      {
+        "code": "PLN001",
+        "message": "Wide slab: one case is larger than the pallet floor. It is not counted."
+      },
+      {
+        "code": "PLN002",
+        "message": "Sugar: weight limits this pallet, not space."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "text": [
+      "You need 10 pallets.",
+      "Cases that do not fit on a pallet and are not counted: 5.",
+      "Quick bound by volume: 11 pallets."
+    ]
+  },
+  "cargo van": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 8
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 40
+          },
+          {
+            "food": "Juice",
+            "cases": 40
+          }
+        ],
+        "cases": 80,
+        "heightCm": 60,
+        "grossKg": 1500,
+        "no": 9
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 5
+          },
+          {
+            "food": "Rice, long grain",
+            "cases": 37
+          },
+          {
+            "food": "Soup \"big\" can",
+            "cases": 11
+          },
+          {
+            "food": "Beans",
+            "cases": 5
+          }
+        ],
+        "cases": 58,
+        "heightCm": 135,
+        "grossKg": 710.5,
+        "no": 10
+      }
+    ],
+    "totals": {
+      "casesIn": 1103,
+      "casesPlaced": 1098,
+      "casesNotFit": 5,
+      "fullPallets": 8,
+      "mixedPallets": 2,
+      "pallets": 10,
+      "cubePallets": 11
+    },
+    "notFit": [
+      {
+        "food": "Heavy anvil",
+        "cases": 3
+      },
+      {
+        "food": "Wide slab",
+        "cases": 2
+      }
+    ],
+    "skipped": [
+      {
+        "row": 7,
+        "food": "Negative",
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "row": 8,
+        "food": "Half case",
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "row": 9,
+        "food": "",
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 3,
+      "turned": true,
+      "trucks": 0,
+      "trips": 0,
+      "loaded": 0,
+      "unloadable": [
+        9,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "perTruck": [],
+      "warnings": [
+        {
+          "code": "PLN004",
+          "message": "One pallet is heavier than the truck can carry."
+        }
+      ]
+    },
+    "trucks": 0,
+    "trips": 0,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Soup \"big\" can: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN002",
+        "message": "Beans: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Heavy anvil: one case is heavier than the pallet weight limit. It is not counted."
+      },
+      {
+        "code": "PLN001",
+        "message": "Wide slab: one case is larger than the pallet floor. It is not counted."
+      },
+      {
+        "code": "PLN002",
+        "message": "Sugar: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN004",
+        "message": "One pallet is heavier than the truck can carry."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "text": [
+      "You need 10 pallets.",
+      "10 pallets cannot go on this truck.",
+      "Cases that do not fit on a pallet and are not counted: 5.",
+      "Quick bound by volume: 11 pallets."
+    ]
+  },
+  "16 ft box truck": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 8
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 40
+          },
+          {
+            "food": "Juice",
+            "cases": 40
+          }
+        ],
+        "cases": 80,
+        "heightCm": 60,
+        "grossKg": 1500,
+        "no": 9
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 5
+          },
+          {
+            "food": "Rice, long grain",
+            "cases": 37
+          },
+          {
+            "food": "Soup \"big\" can",
+            "cases": 11
+          },
+          {
+            "food": "Beans",
+            "cases": 5
+          }
+        ],
+        "cases": 58,
+        "heightCm": 135,
+        "grossKg": 710.5,
+        "no": 10
+      }
+    ],
+    "totals": {
+      "casesIn": 1103,
+      "casesPlaced": 1098,
+      "casesNotFit": 5,
+      "fullPallets": 8,
+      "mixedPallets": 2,
+      "pallets": 10,
+      "cubePallets": 11
+    },
+    "notFit": [
+      {
+        "food": "Heavy anvil",
+        "cases": 3
+      },
+      {
+        "food": "Wide slab",
+        "cases": 2
+      }
+    ],
+    "skipped": [
+      {
+        "row": 7,
+        "food": "Negative",
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "row": 8,
+        "food": "Half case",
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "row": 9,
+        "food": "",
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 8,
+      "turned": false,
+      "trucks": 9,
+      "trips": 9,
+      "loaded": 10,
+      "unloadable": [],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 2,
+          "ids": [
+            9,
+            10
+          ],
+          "weightKg": 2210.5,
+          "positionFillPct": 25,
+          "weightFillPct": 88.4
+        },
+        {
+          "truck": 2,
+          "pallets": 1,
+          "ids": [
+            1
+          ],
+          "weightKg": 1460,
+          "positionFillPct": 12.5,
+          "weightFillPct": 58.4
+        },
+        {
+          "truck": 3,
+          "pallets": 1,
+          "ids": [
+            2
+          ],
+          "weightKg": 1460,
+          "positionFillPct": 12.5,
+          "weightFillPct": 58.4
+        },
+        {
+          "truck": 4,
+          "pallets": 1,
+          "ids": [
+            3
+          ],
+          "weightKg": 1460,
+          "positionFillPct": 12.5,
+          "weightFillPct": 58.4
+        },
+        {
+          "truck": 5,
+          "pallets": 1,
+          "ids": [
+            4
+          ],
+          "weightKg": 1460,
+          "positionFillPct": 12.5,
+          "weightFillPct": 58.4
+        },
+        {
+          "truck": 6,
+          "pallets": 1,
+          "ids": [
+            5
+          ],
+          "weightKg": 1460,
+          "positionFillPct": 12.5,
+          "weightFillPct": 58.4
+        },
+        {
+          "truck": 7,
+          "pallets": 1,
+          "ids": [
+            6
+          ],
+          "weightKg": 1460,
+          "positionFillPct": 12.5,
+          "weightFillPct": 58.4
+        },
+        {
+          "truck": 8,
+          "pallets": 1,
+          "ids": [
+            7
+          ],
+          "weightKg": 1460,
+          "positionFillPct": 12.5,
+          "weightFillPct": 58.4
+        },
+        {
+          "truck": 9,
+          "pallets": 1,
+          "ids": [
+            8
+          ],
+          "weightKg": 1460,
+          "positionFillPct": 12.5,
+          "weightFillPct": 58.4
+        }
+      ],
+      "warnings": []
+    },
+    "trucks": 9,
+    "trips": 9,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Soup \"big\" can: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN002",
+        "message": "Beans: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Heavy anvil: one case is heavier than the pallet weight limit. It is not counted."
+      },
+      {
+        "code": "PLN001",
+        "message": "Wide slab: one case is larger than the pallet floor. It is not counted."
+      },
+      {
+        "code": "PLN002",
+        "message": "Sugar: weight limits this pallet, not space."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "text": [
+      "You need 10 pallets. They need 9 16 ft box trucks, or 9 trips with one 16 ft box truck (10 of 72 floor spaces, 62 percent of the weight limit).",
+      "Cases that do not fit on a pallet and are not counted: 5.",
+      "Quick bound by volume: 11 pallets."
+    ]
+  },
+  "26 ft box truck": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 8
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 40
+          },
+          {
+            "food": "Juice",
+            "cases": 40
+          }
+        ],
+        "cases": 80,
+        "heightCm": 60,
+        "grossKg": 1500,
+        "no": 9
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 5
+          },
+          {
+            "food": "Rice, long grain",
+            "cases": 37
+          },
+          {
+            "food": "Soup \"big\" can",
+            "cases": 11
+          },
+          {
+            "food": "Beans",
+            "cases": 5
+          }
+        ],
+        "cases": 58,
+        "heightCm": 135,
+        "grossKg": 710.5,
+        "no": 10
+      }
+    ],
+    "totals": {
+      "casesIn": 1103,
+      "casesPlaced": 1098,
+      "casesNotFit": 5,
+      "fullPallets": 8,
+      "mixedPallets": 2,
+      "pallets": 10,
+      "cubePallets": 11
+    },
+    "notFit": [
+      {
+        "food": "Heavy anvil",
+        "cases": 3
+      },
+      {
+        "food": "Wide slab",
+        "cases": 2
+      }
+    ],
+    "skipped": [
+      {
+        "row": 7,
+        "food": "Negative",
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "row": 8,
+        "food": "Half case",
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "row": 9,
+        "food": "",
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 14,
+      "turned": true,
+      "trucks": 4,
+      "trips": 4,
+      "loaded": 10,
+      "unloadable": [],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 3,
+          "ids": [
+            9,
+            1,
+            2
+          ],
+          "weightKg": 4420,
+          "positionFillPct": 21.4,
+          "weightFillPct": 98.2
+        },
+        {
+          "truck": 2,
+          "pallets": 3,
+          "ids": [
+            3,
+            4,
+            5
+          ],
+          "weightKg": 4380,
+          "positionFillPct": 21.4,
+          "weightFillPct": 97.3
+        },
+        {
+          "truck": 3,
+          "pallets": 3,
+          "ids": [
+            6,
+            7,
+            8
+          ],
+          "weightKg": 4380,
+          "positionFillPct": 21.4,
+          "weightFillPct": 97.3
+        },
+        {
+          "truck": 4,
+          "pallets": 1,
+          "ids": [
+            10
+          ],
+          "weightKg": 710.5,
+          "positionFillPct": 7.1,
+          "weightFillPct": 15.8
+        }
+      ],
+      "warnings": []
+    },
+    "trucks": 4,
+    "trips": 4,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Soup \"big\" can: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN002",
+        "message": "Beans: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Heavy anvil: one case is heavier than the pallet weight limit. It is not counted."
+      },
+      {
+        "code": "PLN001",
+        "message": "Wide slab: one case is larger than the pallet floor. It is not counted."
+      },
+      {
+        "code": "PLN002",
+        "message": "Sugar: weight limits this pallet, not space."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "text": [
+      "You need 10 pallets. They need 4 26 ft box trucks, or 4 trips with one 26 ft box truck (10 of 56 floor spaces, 78 percent of the weight limit).",
+      "Cases that do not fit on a pallet and are not counted: 5.",
+      "Quick bound by volume: 11 pallets."
+    ]
+  },
+  "53 ft trailer": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 8
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 40
+          },
+          {
+            "food": "Juice",
+            "cases": 40
+          }
+        ],
+        "cases": 80,
+        "heightCm": 60,
+        "grossKg": 1500,
+        "no": 9
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 5
+          },
+          {
+            "food": "Rice, long grain",
+            "cases": 37
+          },
+          {
+            "food": "Soup \"big\" can",
+            "cases": 11
+          },
+          {
+            "food": "Beans",
+            "cases": 5
+          }
+        ],
+        "cases": 58,
+        "heightCm": 135,
+        "grossKg": 710.5,
+        "no": 10
+      }
+    ],
+    "totals": {
+      "casesIn": 1103,
+      "casesPlaced": 1098,
+      "casesNotFit": 5,
+      "fullPallets": 8,
+      "mixedPallets": 2,
+      "pallets": 10,
+      "cubePallets": 11
+    },
+    "notFit": [
+      {
+        "food": "Heavy anvil",
+        "cases": 3
+      },
+      {
+        "food": "Wide slab",
+        "cases": 2
+      }
+    ],
+    "skipped": [
+      {
+        "row": 7,
+        "food": "Negative",
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "row": 8,
+        "food": "Half case",
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "row": 9,
+        "food": "",
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 32,
+      "turned": true,
+      "trucks": 1,
+      "trips": 1,
+      "loaded": 10,
+      "unloadable": [],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 10,
+          "ids": [
+            9,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "weightKg": 13890.5,
+          "positionFillPct": 31.3,
+          "weightFillPct": 69.5
+        }
+      ],
+      "warnings": []
+    },
+    "trucks": 1,
+    "trips": 1,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Soup \"big\" can: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN002",
+        "message": "Beans: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Heavy anvil: one case is heavier than the pallet weight limit. It is not counted."
+      },
+      {
+        "code": "PLN001",
+        "message": "Wide slab: one case is larger than the pallet floor. It is not counted."
+      },
+      {
+        "code": "PLN002",
+        "message": "Sugar: weight limits this pallet, not space."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "text": [
+      "You need 10 pallets. They fit on 1 53 ft trailer (10 of 32 floor spaces, 70 percent of the weight limit).",
+      "Cases that do not fit on a pallet and are not counted: 5.",
+      "Quick bound by volume: 11 pallets."
+    ]
+  },
+  "tiny cart": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 8
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 40
+          },
+          {
+            "food": "Juice",
+            "cases": 40
+          }
+        ],
+        "cases": 80,
+        "heightCm": 60,
+        "grossKg": 1500,
+        "no": 9
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 5
+          },
+          {
+            "food": "Rice, long grain",
+            "cases": 37
+          },
+          {
+            "food": "Soup \"big\" can",
+            "cases": 11
+          },
+          {
+            "food": "Beans",
+            "cases": 5
+          }
+        ],
+        "cases": 58,
+        "heightCm": 135,
+        "grossKg": 710.5,
+        "no": 10
+      }
+    ],
+    "totals": {
+      "casesIn": 1103,
+      "casesPlaced": 1098,
+      "casesNotFit": 5,
+      "fullPallets": 8,
+      "mixedPallets": 2,
+      "pallets": 10,
+      "cubePallets": 11
+    },
+    "notFit": [
+      {
+        "food": "Heavy anvil",
+        "cases": 3
+      },
+      {
+        "food": "Wide slab",
+        "cases": 2
+      }
+    ],
+    "skipped": [
+      {
+        "row": 7,
+        "food": "Negative",
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "row": 8,
+        "food": "Half case",
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "row": 9,
+        "food": "",
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 0,
+      "turned": false,
+      "trucks": 0,
+      "trips": 0,
+      "loaded": 0,
+      "unloadable": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "perTruck": [],
+      "warnings": [
+        {
+          "code": "PLN005",
+          "message": "The pallet does not fit on the truck floor."
+        }
+      ]
+    },
+    "trucks": 0,
+    "trips": 0,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Soup \"big\" can: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN002",
+        "message": "Beans: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Heavy anvil: one case is heavier than the pallet weight limit. It is not counted."
+      },
+      {
+        "code": "PLN001",
+        "message": "Wide slab: one case is larger than the pallet floor. It is not counted."
+      },
+      {
+        "code": "PLN002",
+        "message": "Sugar: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN005",
+        "message": "The pallet does not fit on the truck floor."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "text": [
+      "You need 10 pallets.",
+      "10 pallets cannot go on this truck.",
+      "Cases that do not fit on a pallet and are not counted: 5.",
+      "Quick bound by volume: 11 pallets."
+    ]
+  },
+  "small cart": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Juice",
+            "cases": 120
+          }
+        ],
+        "cases": 120,
+        "heightCm": 150,
+        "grossKg": 1460,
+        "no": 8
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 40
+          },
+          {
+            "food": "Juice",
+            "cases": 40
+          }
+        ],
+        "cases": 80,
+        "heightCm": 60,
+        "grossKg": 1500,
+        "no": 9
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Sugar",
+            "cases": 5
+          },
+          {
+            "food": "Rice, long grain",
+            "cases": 37
+          },
+          {
+            "food": "Soup \"big\" can",
+            "cases": 11
+          },
+          {
+            "food": "Beans",
+            "cases": 5
+          }
+        ],
+        "cases": 58,
+        "heightCm": 135,
+        "grossKg": 710.5,
+        "no": 10
+      }
+    ],
+    "totals": {
+      "casesIn": 1103,
+      "casesPlaced": 1098,
+      "casesNotFit": 5,
+      "fullPallets": 8,
+      "mixedPallets": 2,
+      "pallets": 10,
+      "cubePallets": 11
+    },
+    "notFit": [
+      {
+        "food": "Heavy anvil",
+        "cases": 3
+      },
+      {
+        "food": "Wide slab",
+        "cases": 2
+      }
+    ],
+    "skipped": [
+      {
+        "row": 7,
+        "food": "Negative",
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "row": 8,
+        "food": "Half case",
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "row": 9,
+        "food": "",
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 0,
+      "turned": false,
+      "trucks": 0,
+      "trips": 0,
+      "loaded": 0,
+      "unloadable": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "perTruck": [],
+      "warnings": [
+        {
+          "code": "PLN005",
+          "message": "The pallet does not fit on the truck floor."
+        }
+      ]
+    },
+    "trucks": 0,
+    "trips": 0,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Soup \"big\" can: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN002",
+        "message": "Beans: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Heavy anvil: one case is heavier than the pallet weight limit. It is not counted."
+      },
+      {
+        "code": "PLN001",
+        "message": "Wide slab: one case is larger than the pallet floor. It is not counted."
+      },
+      {
+        "code": "PLN002",
+        "message": "Sugar: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN005",
+        "message": "The pallet does not fit on the truck floor."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 7 (Negative) is skipped: length must be a number greater than 0."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Half case) is skipped: cases must be a whole number."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 9 is skipped: the food name is empty."
+      }
+    ],
+    "text": [
+      "You need 10 pallets.",
+      "10 pallets cannot go on this truck.",
+      "Cases that do not fit on a pallet and are not counted: 5.",
+      "Quick bound by volume: 11 pallets."
+    ]
+  }
+}

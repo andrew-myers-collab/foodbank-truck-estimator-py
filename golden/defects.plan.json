@@ -1,0 +1,2767 @@
+{
+  "lines": 7,
+  "noTruck": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 27
+          },
+          {
+            "food": "Canned vegetables",
+            "cases": 12
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 27
+          }
+        ],
+        "cases": 66,
+        "heightCm": 147,
+        "grossKg": 1004,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 4
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 7
+          },
+          {
+            "food": "Cereal",
+            "cases": 27
+          }
+        ],
+        "cases": 38,
+        "heightCm": 146,
+        "grossKg": 271,
+        "no": 20
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 7
+          },
+          {
+            "food": "Bottled water",
+            "cases": 1
+          }
+        ],
+        "cases": 8,
+        "heightCm": 52,
+        "grossKg": 79,
+        "no": 21
+      }
+    ],
+    "totals": {
+      "casesIn": 1150,
+      "casesPlaced": 1050,
+      "casesNotFit": 100,
+      "fullPallets": 18,
+      "mixedPallets": 3,
+      "pallets": 21,
+      "cubePallets": 19
+    },
+    "notFit": [
+      {
+        "food": "Tall Crate",
+        "cases": 100
+      }
+    ],
+    "skipped": [
+      {
+        "row": 8,
+        "food": "Mystery box",
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "truck": null,
+    "trucks": 0,
+    "trips": 0,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Bottled water: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Tall Crate: one case is taller than the stack limit. It is not counted."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "text": [
+      "You need 21 pallets.",
+      "Cases that do not fit on a pallet and are not counted: 100.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "cargo van": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 27
+          },
+          {
+            "food": "Canned vegetables",
+            "cases": 12
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 27
+          }
+        ],
+        "cases": 66,
+        "heightCm": 147,
+        "grossKg": 1004,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 4
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 7
+          },
+          {
+            "food": "Cereal",
+            "cases": 27
+          }
+        ],
+        "cases": 38,
+        "heightCm": 146,
+        "grossKg": 271,
+        "no": 20
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 7
+          },
+          {
+            "food": "Bottled water",
+            "cases": 1
+          }
+        ],
+        "cases": 8,
+        "heightCm": 52,
+        "grossKg": 79,
+        "no": 21
+      }
+    ],
+    "totals": {
+      "casesIn": 1150,
+      "casesPlaced": 1050,
+      "casesNotFit": 100,
+      "fullPallets": 18,
+      "mixedPallets": 3,
+      "pallets": 21,
+      "cubePallets": 19
+    },
+    "notFit": [
+      {
+        "food": "Tall Crate",
+        "cases": 100
+      }
+    ],
+    "skipped": [
+      {
+        "row": 8,
+        "food": "Mystery box",
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 3,
+      "turned": true,
+      "trucks": 8,
+      "trips": 8,
+      "loaded": 16,
+      "unloadable": [
+        3,
+        4,
+        1,
+        2,
+        19
+      ],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 2,
+          "ids": [
+            5,
+            9
+          ],
+          "weightKg": 652,
+          "positionFillPct": 66.7,
+          "weightFillPct": 93.1
+        },
+        {
+          "truck": 2,
+          "pallets": 2,
+          "ids": [
+            6,
+            10
+          ],
+          "weightKg": 652,
+          "positionFillPct": 66.7,
+          "weightFillPct": 93.1
+        },
+        {
+          "truck": 3,
+          "pallets": 2,
+          "ids": [
+            7,
+            11
+          ],
+          "weightKg": 652,
+          "positionFillPct": 66.7,
+          "weightFillPct": 93.1
+        },
+        {
+          "truck": 4,
+          "pallets": 2,
+          "ids": [
+            8,
+            12
+          ],
+          "weightKg": 652,
+          "positionFillPct": 66.7,
+          "weightFillPct": 93.1
+        },
+        {
+          "truck": 5,
+          "pallets": 2,
+          "ids": [
+            15,
+            20
+          ],
+          "weightKg": 651,
+          "positionFillPct": 66.7,
+          "weightFillPct": 93
+        },
+        {
+          "truck": 6,
+          "pallets": 3,
+          "ids": [
+            16,
+            13,
+            21
+          ],
+          "weightKg": 659,
+          "positionFillPct": 100,
+          "weightFillPct": 94.1
+        },
+        {
+          "truck": 7,
+          "pallets": 2,
+          "ids": [
+            17,
+            14
+          ],
+          "weightKg": 580,
+          "positionFillPct": 66.7,
+          "weightFillPct": 82.9
+        },
+        {
+          "truck": 8,
+          "pallets": 1,
+          "ids": [
+            18
+          ],
+          "weightKg": 380,
+          "positionFillPct": 33.3,
+          "weightFillPct": 54.3
+        }
+      ],
+      "warnings": [
+        {
+          "code": "PLN004",
+          "message": "One pallet is heavier than the truck can carry."
+        }
+      ]
+    },
+    "trucks": 8,
+    "trips": 8,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Bottled water: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Tall Crate: one case is taller than the stack limit. It is not counted."
+      },
+      {
+        "code": "PLN004",
+        "message": "One pallet is heavier than the truck can carry."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "text": [
+      "You need 21 pallets. They need 8 cargo vans, or 8 trips with one cargo van (16 of 24 floor spaces, 88 percent of the weight limit).",
+      "5 pallets cannot go on this truck.",
+      "Cases that do not fit on a pallet and are not counted: 100.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "16 ft box truck": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 27
+          },
+          {
+            "food": "Canned vegetables",
+            "cases": 12
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 27
+          }
+        ],
+        "cases": 66,
+        "heightCm": 147,
+        "grossKg": 1004,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 4
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 7
+          },
+          {
+            "food": "Cereal",
+            "cases": 27
+          }
+        ],
+        "cases": 38,
+        "heightCm": 146,
+        "grossKg": 271,
+        "no": 20
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 7
+          },
+          {
+            "food": "Bottled water",
+            "cases": 1
+          }
+        ],
+        "cases": 8,
+        "heightCm": 52,
+        "grossKg": 79,
+        "no": 21
+      }
+    ],
+    "totals": {
+      "casesIn": 1150,
+      "casesPlaced": 1050,
+      "casesNotFit": 100,
+      "fullPallets": 18,
+      "mixedPallets": 3,
+      "pallets": 21,
+      "cubePallets": 19
+    },
+    "notFit": [
+      {
+        "food": "Tall Crate",
+        "cases": 100
+      }
+    ],
+    "skipped": [
+      {
+        "row": 8,
+        "food": "Mystery box",
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 8,
+      "turned": false,
+      "trucks": 5,
+      "trips": 5,
+      "loaded": 21,
+      "unloadable": [],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 2,
+          "ids": [
+            3,
+            19
+          ],
+          "weightKg": 2488,
+          "positionFillPct": 25,
+          "weightFillPct": 99.5
+        },
+        {
+          "truck": 2,
+          "pallets": 4,
+          "ids": [
+            4,
+            5,
+            6,
+            21
+          ],
+          "weightKg": 2467,
+          "positionFillPct": 50,
+          "weightFillPct": 98.7
+        },
+        {
+          "truck": 3,
+          "pallets": 3,
+          "ids": [
+            1,
+            7,
+            8
+          ],
+          "weightKg": 2364,
+          "positionFillPct": 37.5,
+          "weightFillPct": 94.6
+        },
+        {
+          "truck": 4,
+          "pallets": 4,
+          "ids": [
+            2,
+            15,
+            16,
+            20
+          ],
+          "weightKg": 2491,
+          "positionFillPct": 50,
+          "weightFillPct": 99.6
+        },
+        {
+          "truck": 5,
+          "pallets": 8,
+          "ids": [
+            17,
+            18,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "weightKg": 1960,
+          "positionFillPct": 100,
+          "weightFillPct": 78.4
+        }
+      ],
+      "warnings": []
+    },
+    "trucks": 5,
+    "trips": 5,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Bottled water: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Tall Crate: one case is taller than the stack limit. It is not counted."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "text": [
+      "You need 21 pallets. They need 5 16 ft box trucks, or 5 trips with one 16 ft box truck (21 of 40 floor spaces, 95 percent of the weight limit).",
+      "Cases that do not fit on a pallet and are not counted: 100.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "26 ft box truck": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 27
+          },
+          {
+            "food": "Canned vegetables",
+            "cases": 12
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 27
+          }
+        ],
+        "cases": 66,
+        "heightCm": 147,
+        "grossKg": 1004,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 4
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 7
+          },
+          {
+            "food": "Cereal",
+            "cases": 27
+          }
+        ],
+        "cases": 38,
+        "heightCm": 146,
+        "grossKg": 271,
+        "no": 20
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 7
+          },
+          {
+            "food": "Bottled water",
+            "cases": 1
+          }
+        ],
+        "cases": 8,
+        "heightCm": 52,
+        "grossKg": 79,
+        "no": 21
+      }
+    ],
+    "totals": {
+      "casesIn": 1150,
+      "casesPlaced": 1050,
+      "casesNotFit": 100,
+      "fullPallets": 18,
+      "mixedPallets": 3,
+      "pallets": 21,
+      "cubePallets": 19
+    },
+    "notFit": [
+      {
+        "food": "Tall Crate",
+        "cases": 100
+      }
+    ],
+    "skipped": [
+      {
+        "row": 8,
+        "food": "Mystery box",
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 14,
+      "turned": true,
+      "trucks": 3,
+      "trips": 3,
+      "loaded": 21,
+      "unloadable": [],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 3,
+          "ids": [
+            3,
+            4,
+            1
+          ],
+          "weightKg": 4428,
+          "positionFillPct": 21.4,
+          "weightFillPct": 98.4
+        },
+        {
+          "truck": 2,
+          "pallets": 7,
+          "ids": [
+            2,
+            19,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "weightKg": 4472,
+          "positionFillPct": 50,
+          "weightFillPct": 99.4
+        },
+        {
+          "truck": 3,
+          "pallets": 11,
+          "ids": [
+            15,
+            16,
+            17,
+            18,
+            20,
+            10,
+            11,
+            12,
+            13,
+            14,
+            21
+          ],
+          "weightKg": 2870,
+          "positionFillPct": 78.6,
+          "weightFillPct": 63.8
+        }
+      ],
+      "warnings": []
+    },
+    "trucks": 3,
+    "trips": 3,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Bottled water: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Tall Crate: one case is taller than the stack limit. It is not counted."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "text": [
+      "You need 21 pallets. They need 3 26 ft box trucks, or 3 trips with one 26 ft box truck (21 of 42 floor spaces, 88 percent of the weight limit).",
+      "Cases that do not fit on a pallet and are not counted: 100.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "53 ft trailer": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 27
+          },
+          {
+            "food": "Canned vegetables",
+            "cases": 12
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 27
+          }
+        ],
+        "cases": 66,
+        "heightCm": 147,
+        "grossKg": 1004,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 4
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 7
+          },
+          {
+            "food": "Cereal",
+            "cases": 27
+          }
+        ],
+        "cases": 38,
+        "heightCm": 146,
+        "grossKg": 271,
+        "no": 20
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 7
+          },
+          {
+            "food": "Bottled water",
+            "cases": 1
+          }
+        ],
+        "cases": 8,
+        "heightCm": 52,
+        "grossKg": 79,
+        "no": 21
+      }
+    ],
+    "totals": {
+      "casesIn": 1150,
+      "casesPlaced": 1050,
+      "casesNotFit": 100,
+      "fullPallets": 18,
+      "mixedPallets": 3,
+      "pallets": 21,
+      "cubePallets": 19
+    },
+    "notFit": [
+      {
+        "food": "Tall Crate",
+        "cases": 100
+      }
+    ],
+    "skipped": [
+      {
+        "row": 8,
+        "food": "Mystery box",
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 32,
+      "turned": true,
+      "trucks": 1,
+      "trips": 1,
+      "loaded": 21,
+      "unloadable": [],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 21,
+          "ids": [
+            3,
+            4,
+            1,
+            2,
+            19,
+            5,
+            6,
+            7,
+            8,
+            15,
+            16,
+            17,
+            18,
+            20,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            21
+          ],
+          "weightKg": 11770,
+          "positionFillPct": 65.6,
+          "weightFillPct": 58.9
+        }
+      ],
+      "warnings": []
+    },
+    "trucks": 1,
+    "trips": 1,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Bottled water: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Tall Crate: one case is taller than the stack limit. It is not counted."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "text": [
+      "You need 21 pallets. They fit on 1 53 ft trailer (21 of 32 floor spaces, 59 percent of the weight limit).",
+      "Cases that do not fit on a pallet and are not counted: 100.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "tiny cart": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 27
+          },
+          {
+            "food": "Canned vegetables",
+            "cases": 12
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 27
+          }
+        ],
+        "cases": 66,
+        "heightCm": 147,
+        "grossKg": 1004,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 4
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 7
+          },
+          {
+            "food": "Cereal",
+            "cases": 27
+          }
+        ],
+        "cases": 38,
+        "heightCm": 146,
+        "grossKg": 271,
+        "no": 20
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 7
+          },
+          {
+            "food": "Bottled water",
+            "cases": 1
+          }
+        ],
+        "cases": 8,
+        "heightCm": 52,
+        "grossKg": 79,
+        "no": 21
+      }
+    ],
+    "totals": {
+      "casesIn": 1150,
+      "casesPlaced": 1050,
+      "casesNotFit": 100,
+      "fullPallets": 18,
+      "mixedPallets": 3,
+      "pallets": 21,
+      "cubePallets": 19
+    },
+    "notFit": [
+      {
+        "food": "Tall Crate",
+        "cases": 100
+      }
+    ],
+    "skipped": [
+      {
+        "row": 8,
+        "food": "Mystery box",
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 0,
+      "turned": false,
+      "trucks": 0,
+      "trips": 0,
+      "loaded": 0,
+      "unloadable": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "perTruck": [],
+      "warnings": [
+        {
+          "code": "PLN005",
+          "message": "The pallet does not fit on the truck floor."
+        }
+      ]
+    },
+    "trucks": 0,
+    "trips": 0,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Bottled water: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Tall Crate: one case is taller than the stack limit. It is not counted."
+      },
+      {
+        "code": "PLN005",
+        "message": "The pallet does not fit on the truck floor."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "text": [
+      "You need 21 pallets.",
+      "21 pallets cannot go on this truck.",
+      "Cases that do not fit on a pallet and are not counted: 100.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "small cart": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 61
+          }
+        ],
+        "cases": 61,
+        "heightCm": 140,
+        "grossKg": 1484,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Bottled water",
+            "cases": 27
+          },
+          {
+            "food": "Canned vegetables",
+            "cases": 12
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 27
+          }
+        ],
+        "cases": 66,
+        "heightCm": 147,
+        "grossKg": 1004,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 4
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 7
+          },
+          {
+            "food": "Cereal",
+            "cases": 27
+          }
+        ],
+        "cases": 38,
+        "heightCm": 146,
+        "grossKg": 271,
+        "no": 20
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 7
+          },
+          {
+            "food": "Bottled water",
+            "cases": 1
+          }
+        ],
+        "cases": 8,
+        "heightCm": 52,
+        "grossKg": 79,
+        "no": 21
+      }
+    ],
+    "totals": {
+      "casesIn": 1150,
+      "casesPlaced": 1050,
+      "casesNotFit": 100,
+      "fullPallets": 18,
+      "mixedPallets": 3,
+      "pallets": 21,
+      "cubePallets": 19
+    },
+    "notFit": [
+      {
+        "food": "Tall Crate",
+        "cases": 100
+      }
+    ],
+    "skipped": [
+      {
+        "row": 8,
+        "food": "Mystery box",
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "truck": {
+      "positionsPerTruck": 0,
+      "turned": false,
+      "trucks": 0,
+      "trips": 0,
+      "loaded": 0,
+      "unloadable": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "perTruck": [],
+      "warnings": [
+        {
+          "code": "PLN005",
+          "message": "The pallet does not fit on the truck floor."
+        }
+      ]
+    },
+    "trucks": 0,
+    "trips": 0,
+    "warnings": [
+      {
+        "code": "PLN002",
+        "message": "Bottled water: weight limits this pallet, not space."
+      },
+      {
+        "code": "PLN001",
+        "message": "Tall Crate: one case is taller than the stack limit. It is not counted."
+      },
+      {
+        "code": "PLN005",
+        "message": "The pallet does not fit on the truck floor."
+      },
+      {
+        "code": "LIN001",
+        "message": "Line 8 (Mystery box) is skipped: cases must be a number greater than 0."
+      }
+    ],
+    "text": [
+      "You need 21 pallets.",
+      "21 pallets cannot go on this truck.",
+      "Cases that do not fit on a pallet and are not counted: 100.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  }
+}

@@ -1,0 +1,2397 @@
+{
+  "lines": 4,
+  "noTruck": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 48
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 30
+          }
+        ],
+        "cases": 78,
+        "heightCm": 148,
+        "grossKg": 740,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 20
+          }
+        ],
+        "cases": 20,
+        "heightCm": 96,
+        "grossKg": 120,
+        "no": 20
+      }
+    ],
+    "totals": {
+      "casesIn": 1100,
+      "casesPlaced": 1100,
+      "casesNotFit": 0,
+      "fullPallets": 18,
+      "mixedPallets": 2,
+      "pallets": 20,
+      "cubePallets": 19
+    },
+    "notFit": [],
+    "skipped": [],
+    "truck": null,
+    "trucks": 0,
+    "trips": 0,
+    "warnings": [],
+    "text": [
+      "You need 20 pallets.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "cargo van": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 48
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 30
+          }
+        ],
+        "cases": 78,
+        "heightCm": 148,
+        "grossKg": 740,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 20
+          }
+        ],
+        "cases": 20,
+        "heightCm": 96,
+        "grossKg": 120,
+        "no": 20
+      }
+    ],
+    "totals": {
+      "casesIn": 1100,
+      "casesPlaced": 1100,
+      "casesNotFit": 0,
+      "fullPallets": 18,
+      "mixedPallets": 2,
+      "pallets": 20,
+      "cubePallets": 19
+    },
+    "notFit": [],
+    "skipped": [],
+    "truck": {
+      "positionsPerTruck": 3,
+      "turned": true,
+      "trucks": 10,
+      "trips": 10,
+      "loaded": 16,
+      "unloadable": [
+        1,
+        2,
+        3,
+        19
+      ],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 2,
+          "ids": [
+            4,
+            9
+          ],
+          "weightKg": 652,
+          "positionFillPct": 66.7,
+          "weightFillPct": 93.1
+        },
+        {
+          "truck": 2,
+          "pallets": 2,
+          "ids": [
+            5,
+            10
+          ],
+          "weightKg": 652,
+          "positionFillPct": 66.7,
+          "weightFillPct": 93.1
+        },
+        {
+          "truck": 3,
+          "pallets": 2,
+          "ids": [
+            6,
+            11
+          ],
+          "weightKg": 652,
+          "positionFillPct": 66.7,
+          "weightFillPct": 93.1
+        },
+        {
+          "truck": 4,
+          "pallets": 2,
+          "ids": [
+            7,
+            12
+          ],
+          "weightKg": 652,
+          "positionFillPct": 66.7,
+          "weightFillPct": 93.1
+        },
+        {
+          "truck": 5,
+          "pallets": 2,
+          "ids": [
+            8,
+            13
+          ],
+          "weightKg": 652,
+          "positionFillPct": 66.7,
+          "weightFillPct": 93.1
+        },
+        {
+          "truck": 6,
+          "pallets": 2,
+          "ids": [
+            14,
+            20
+          ],
+          "weightKg": 500,
+          "positionFillPct": 66.7,
+          "weightFillPct": 71.4
+        },
+        {
+          "truck": 7,
+          "pallets": 1,
+          "ids": [
+            15
+          ],
+          "weightKg": 380,
+          "positionFillPct": 33.3,
+          "weightFillPct": 54.3
+        },
+        {
+          "truck": 8,
+          "pallets": 1,
+          "ids": [
+            16
+          ],
+          "weightKg": 380,
+          "positionFillPct": 33.3,
+          "weightFillPct": 54.3
+        },
+        {
+          "truck": 9,
+          "pallets": 1,
+          "ids": [
+            17
+          ],
+          "weightKg": 380,
+          "positionFillPct": 33.3,
+          "weightFillPct": 54.3
+        },
+        {
+          "truck": 10,
+          "pallets": 1,
+          "ids": [
+            18
+          ],
+          "weightKg": 380,
+          "positionFillPct": 33.3,
+          "weightFillPct": 54.3
+        }
+      ],
+      "warnings": [
+        {
+          "code": "PLN004",
+          "message": "One pallet is heavier than the truck can carry."
+        }
+      ]
+    },
+    "trucks": 10,
+    "trips": 10,
+    "warnings": [
+      {
+        "code": "PLN004",
+        "message": "One pallet is heavier than the truck can carry."
+      }
+    ],
+    "text": [
+      "You need 20 pallets. They need 10 cargo vans, or 10 trips with one cargo van (16 of 30 floor spaces, 76 percent of the weight limit).",
+      "4 pallets cannot go on this truck.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "16 ft box truck": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 48
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 30
+          }
+        ],
+        "cases": 78,
+        "heightCm": 148,
+        "grossKg": 740,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 20
+          }
+        ],
+        "cases": 20,
+        "heightCm": 96,
+        "grossKg": 120,
+        "no": 20
+      }
+    ],
+    "totals": {
+      "casesIn": 1100,
+      "casesPlaced": 1100,
+      "casesNotFit": 0,
+      "fullPallets": 18,
+      "mixedPallets": 2,
+      "pallets": 20,
+      "cubePallets": 19
+    },
+    "notFit": [],
+    "skipped": [],
+    "truck": {
+      "positionsPerTruck": 8,
+      "turned": false,
+      "trucks": 5,
+      "trips": 5,
+      "loaded": 20,
+      "unloadable": [],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 3,
+          "ids": [
+            1,
+            19,
+            9
+          ],
+          "weightKg": 2400,
+          "positionFillPct": 37.5,
+          "weightFillPct": 96
+        },
+        {
+          "truck": 2,
+          "pallets": 4,
+          "ids": [
+            2,
+            4,
+            5,
+            20
+          ],
+          "weightKg": 2484,
+          "positionFillPct": 50,
+          "weightFillPct": 99.4
+        },
+        {
+          "truck": 3,
+          "pallets": 3,
+          "ids": [
+            3,
+            6,
+            7
+          ],
+          "weightKg": 2364,
+          "positionFillPct": 37.5,
+          "weightFillPct": 94.6
+        },
+        {
+          "truck": 4,
+          "pallets": 6,
+          "ids": [
+            8,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "weightKg": 2352,
+          "positionFillPct": 75,
+          "weightFillPct": 94.1
+        },
+        {
+          "truck": 5,
+          "pallets": 4,
+          "ids": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "weightKg": 800,
+          "positionFillPct": 50,
+          "weightFillPct": 32
+        }
+      ],
+      "warnings": []
+    },
+    "trucks": 5,
+    "trips": 5,
+    "warnings": [],
+    "text": [
+      "You need 20 pallets. They need 5 16 ft box trucks, or 5 trips with one 16 ft box truck (20 of 40 floor spaces, 84 percent of the weight limit).",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "26 ft box truck": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 48
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 30
+          }
+        ],
+        "cases": 78,
+        "heightCm": 148,
+        "grossKg": 740,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 20
+          }
+        ],
+        "cases": 20,
+        "heightCm": 96,
+        "grossKg": 120,
+        "no": 20
+      }
+    ],
+    "totals": {
+      "casesIn": 1100,
+      "casesPlaced": 1100,
+      "casesNotFit": 0,
+      "fullPallets": 18,
+      "mixedPallets": 2,
+      "pallets": 20,
+      "cubePallets": 19
+    },
+    "notFit": [],
+    "skipped": [],
+    "truck": {
+      "positionsPerTruck": 14,
+      "turned": true,
+      "trucks": 3,
+      "trips": 3,
+      "loaded": 20,
+      "unloadable": [],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 4,
+          "ids": [
+            1,
+            2,
+            3,
+            20
+          ],
+          "weightKg": 4500,
+          "positionFillPct": 28.6,
+          "weightFillPct": 100
+        },
+        {
+          "truck": 2,
+          "pallets": 10,
+          "ids": [
+            19,
+            4,
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            9
+          ],
+          "weightKg": 4340,
+          "positionFillPct": 71.4,
+          "weightFillPct": 96.4
+        },
+        {
+          "truck": 3,
+          "pallets": 6,
+          "ids": [
+            17,
+            18,
+            10,
+            11,
+            12,
+            13
+          ],
+          "weightKg": 1560,
+          "positionFillPct": 42.9,
+          "weightFillPct": 34.7
+        }
+      ],
+      "warnings": []
+    },
+    "trucks": 3,
+    "trips": 3,
+    "warnings": [],
+    "text": [
+      "You need 20 pallets. They need 3 26 ft box trucks, or 3 trips with one 26 ft box truck (20 of 42 floor spaces, 78 percent of the weight limit).",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "53 ft trailer": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 48
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 30
+          }
+        ],
+        "cases": 78,
+        "heightCm": 148,
+        "grossKg": 740,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 20
+          }
+        ],
+        "cases": 20,
+        "heightCm": 96,
+        "grossKg": 120,
+        "no": 20
+      }
+    ],
+    "totals": {
+      "casesIn": 1100,
+      "casesPlaced": 1100,
+      "casesNotFit": 0,
+      "fullPallets": 18,
+      "mixedPallets": 2,
+      "pallets": 20,
+      "cubePallets": 19
+    },
+    "notFit": [],
+    "skipped": [],
+    "truck": {
+      "positionsPerTruck": 32,
+      "turned": true,
+      "trucks": 1,
+      "trips": 1,
+      "loaded": 20,
+      "unloadable": [],
+      "perTruck": [
+        {
+          "truck": 1,
+          "pallets": 20,
+          "ids": [
+            1,
+            2,
+            3,
+            19,
+            4,
+            5,
+            6,
+            7,
+            8,
+            14,
+            15,
+            16,
+            17,
+            18,
+            9,
+            10,
+            11,
+            12,
+            13,
+            20
+          ],
+          "weightKg": 10400,
+          "positionFillPct": 62.5,
+          "weightFillPct": 52
+        }
+      ],
+      "warnings": []
+    },
+    "trucks": 1,
+    "trips": 1,
+    "warnings": [],
+    "text": [
+      "You need 20 pallets. They fit on 1 53 ft trailer (20 of 32 floor spaces, 52 percent of the weight limit).",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "tiny cart": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 48
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 30
+          }
+        ],
+        "cases": 78,
+        "heightCm": 148,
+        "grossKg": 740,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 20
+          }
+        ],
+        "cases": 20,
+        "heightCm": 96,
+        "grossKg": 120,
+        "no": 20
+      }
+    ],
+    "totals": {
+      "casesIn": 1100,
+      "casesPlaced": 1100,
+      "casesNotFit": 0,
+      "fullPallets": 18,
+      "mixedPallets": 2,
+      "pallets": 20,
+      "cubePallets": 19
+    },
+    "notFit": [],
+    "skipped": [],
+    "truck": {
+      "positionsPerTruck": 0,
+      "turned": false,
+      "trucks": 0,
+      "trips": 0,
+      "loaded": 0,
+      "unloadable": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "perTruck": [],
+      "warnings": [
+        {
+          "code": "PLN005",
+          "message": "The pallet does not fit on the truck floor."
+        }
+      ]
+    },
+    "trucks": 0,
+    "trips": 0,
+    "warnings": [
+      {
+        "code": "PLN005",
+        "message": "The pallet does not fit on the truck floor."
+      }
+    ],
+    "text": [
+      "You need 20 pallets.",
+      "20 pallets cannot go on this truck.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  },
+  "small cart": {
+    "pallets": [
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 1
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 2
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 144
+          }
+        ],
+        "cases": 144,
+        "heightCm": 144,
+        "grossKg": 1460,
+        "no": 3
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 4
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 5
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 6
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 7
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Dry pasta",
+            "cases": 54
+          }
+        ],
+        "cases": 54,
+        "heightCm": 150,
+        "grossKg": 452,
+        "no": 8
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 9
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 10
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 11
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 12
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 36
+          }
+        ],
+        "cases": 36,
+        "heightCm": 128,
+        "grossKg": 200,
+        "no": 13
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 14
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 15
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 16
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 17
+      },
+      {
+        "type": "full",
+        "contents": [
+          {
+            "food": "Produce crate",
+            "cases": 24
+          }
+        ],
+        "cases": 24,
+        "heightCm": 150,
+        "grossKg": 380,
+        "no": 18
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Canned vegetables",
+            "cases": 48
+          },
+          {
+            "food": "Dry pasta",
+            "cases": 30
+          }
+        ],
+        "cases": 78,
+        "heightCm": 148,
+        "grossKg": 740,
+        "no": 19
+      },
+      {
+        "type": "mixed",
+        "contents": [
+          {
+            "food": "Cereal",
+            "cases": 20
+          }
+        ],
+        "cases": 20,
+        "heightCm": 96,
+        "grossKg": 120,
+        "no": 20
+      }
+    ],
+    "totals": {
+      "casesIn": 1100,
+      "casesPlaced": 1100,
+      "casesNotFit": 0,
+      "fullPallets": 18,
+      "mixedPallets": 2,
+      "pallets": 20,
+      "cubePallets": 19
+    },
+    "notFit": [],
+    "skipped": [],
+    "truck": {
+      "positionsPerTruck": 0,
+      "turned": false,
+      "trucks": 0,
+      "trips": 0,
+      "loaded": 0,
+      "unloadable": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "perTruck": [],
+      "warnings": [
+        {
+          "code": "PLN005",
+          "message": "The pallet does not fit on the truck floor."
+        }
+      ]
+    },
+    "trucks": 0,
+    "trips": 0,
+    "warnings": [
+      {
+        "code": "PLN005",
+        "message": "The pallet does not fit on the truck floor."
+      }
+    ],
+    "text": [
+      "You need 20 pallets.",
+      "20 pallets cannot go on this truck.",
+      "Quick bound by volume: 19 pallets."
+    ]
+  }
+}

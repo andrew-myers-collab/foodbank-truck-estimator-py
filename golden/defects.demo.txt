@@ -1,0 +1,6 @@
+defects.csv: 1,150 cases
+Pallets: 21 (cube bound 19)
+16 ft box truck: 5 trucks. 26 ft box truck: 3 trucks.
+Warning: Bottled water: weight limits this pallet, not space. [PLN002]
+Warning: Tall Crate: one case is taller than the stack limit. It is not counted. [PLN001]
+Skipped: Line 8 (Mystery box) is skipped: cases must be a number greater than 0. [LIN001]
