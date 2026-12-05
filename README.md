@@ -1,5 +1,7 @@
 # foodbank-truck-estimator-py
 
+[![ci](https://github.com/andrew-myers-collab/foodbank-truck-estimator-py/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/foodbank-truck-estimator-py/actions/workflows/ci.yml)
+
 A food drive organizer must book a truck and bring pallets before the drive starts. A wrong guess costs a second trip or an empty truck. This tool turns the expected donations (cases by food type, with case size and weight) into a count of pallets and trucks, in plain words. It is a Python port (standard library only) of `foodbank-truck-estimator`, which is written in JavaScript. It gives the same results on the same data.
 
 ## Quick start
